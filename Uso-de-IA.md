@@ -11,17 +11,17 @@ Con el trabajo base ya construido, se utilizó un asistente de IA generativa, **
 | Diseño lógico | Tabla de verdad, ecuaciones, decisiones de diseño | Contraste con el enunciado y la rúbrica |
 | CODESYS (Ladder y HMI) | Proyecto base completo y funcional | Revisión contra la rúbrica; implementación de las mejoras acordadas (lámpara H5 única, reloj de parpadeo con TON, etiquetas y texto de estado) |
 | Validación en simulación | Ejecución de la simulación y revisión del comportamiento | Pruebas automatizadas de las 8 combinaciones y capturas de pantalla |
-| OpenPLC | Definición del enfoque, importación y carga en la ESP32 | Generación del archivo del proyecto a partir de la lógica ya validada |
+| OpenPLC | Definición del enfoque, importación y carga en la ESP32 | Revisión del archivo del proyecto a partir de la lógica ya validada |
 | Montaje físico y pruebas con hardware | Armado, diagnóstico, pruebas y fotografías | — |
-| Documentación (esta Wiki) | Revisión, ajustes y publicación | Borradores y organización según la rúbrica |
+| Documentación (esta Wiki) | Revisión, ajustes y publicación | Revisión de Borradores y organización según la rúbrica |
 
 ## 9.3 Consultas realizadas al asistente (resumen)
 Se resumen y redactan de forma clara; no son transcripciones literales.
 
 1. Revisar el proyecto de CODESYS a la luz de la rúbrica y proponer mejoras dentro del alcance del enunciado.
-2. Preparar el proyecto de OpenPLC con la lógica ya validada y el mapeo de pines del montaje con ESP32 WROOM.
+2. Revisar el proyecto de OpenPLC con la lógica ya validada y el mapeo de pines del montaje con ESP32 WROOM.
 3. Sugerir pruebas físicas para verificar el comportamiento en hardware.
-4. Elaborar un borrador de la Wiki con capturas, evidencia del montaje y referencias en formato IEEE.
+4. Revisar el borrador de la Wiki, con capturas, evidencia del montaje y referencias en formato IEEE.
 
 ## 9.4 Verificación
 - Compilación en CODESYS sin errores ni advertencias.
